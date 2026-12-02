@@ -1,0 +1,41 @@
+{
+  "name": "account-keeper",
+  "version": "1.0.1",
+  "author": "Mark DU",
+  "private": true,
+  "type": "module",
+  "description": "账号管家（Account Keeper）：给客户账号打上「公司 / 姓名 / 备注」标签的本地密码保险库",
+  "scripts": {
+    "dev": "wxt",
+    "dev:edge": "wxt -b edge",
+    "build": "wxt build",
+    "build:plain": "cross-env NO_OBFUSCATE=1 wxt build",
+    "build:edge": "wxt build -b edge",
+    "zip": "wxt zip",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "postinstall": "wxt prepare"
+  },
+  "dependencies": {
+    "tldts": "^7.5.4",
+    "vue": "^3.5.45",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@webext-core/fake-browser": "^2.0.1",
+    "@wxt-dev/module-vue": "^1.0.3",
+    "cross-env": "^10.1.0",
+    "eslint": "^9.39.0",
+    "eslint-plugin-vue": "^10.12.1",
+    "javascript-obfuscator": "^5.11.0",
+    "jsdom": "^31.0.1",
+    "prettier": "^3.10.1",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.73.0",
+    "vitest": "^5.1.0",
+    "vue-tsc": "^3.3.14",
+    "wxt": "^0.21.5"
+  }
+}
